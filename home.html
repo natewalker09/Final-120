@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Azteca Roadhouse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Azteca Roadhouse</h1>
+
+    <input type="text" id="customerName" placeholder="Enter Customer Name">
+
+    <h2>Menu</h2>
+    <div id="menu"></div>
+
+    <hr>
+
+    <h2>Shopping Cart</h2>
+    <div id="cart"></div>
+
+    <h3>Subtotal: $<span id="subtotal">0.00</span></h3>
+
+    <label>Tip Amount:</label>
+    <input type="number" id="tip" value="0">
+
+    <br><br>
+
+    <label>Payment Method:</label>
+    <select id="paymentMethod">
+        <option>Cash</option>
+        <option>Card</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="checkout()">Checkout</button>
+
+    <hr>
+
+    <h2>Receipt</h2>
+    <div id="receipt"></div>
+
+    <hr>
+
+    <h2>Staff Dashboard</h2>
+    <div id="dashboard"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
