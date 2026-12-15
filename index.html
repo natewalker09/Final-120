@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Azteca Roadhouse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>AZTECA ROADHOUSE</h1>
+        <p>Manager Portal</p>
+    </header>
+
+    <!-- MANAGER LOGIN -->
+    <section class="login-section" id="login-section">
+
+        <h2>Manager Login</h2>
+        <p>Enter your manager information.</p>
+
+        <input type="text" id="username"
+            placeholder="Enter Username">
+
+        <input type="password" id="password"
+            placeholder="Enter Password">
+
+        <button onclick="managerLogin()">Login</button>
+
+        <p id="login-message"></p>
+
+    </section>
+
+    <!-- MANAGER DASHBOARD -->
+    <section id="dashboard" style="display: none;">
+
+        <h2>Manager Dashboard</h2>
+        <p>Welcome to Azteca Roadhouse Menu Management.</p>
+
+        <button onclick="managerLogout()">Logout</button>
+
+        <hr>
+
+        <h2>Add Menu Item</h2>
+
+        <input type="text" id="item-name"
+            placeholder="Food Name">
+
+        <input type="text" id="item-description"
+            placeholder="Food Description">
+
+        <input type="number" id="item-price"
+            placeholder="Food Price">
+
+        <button onclick="addItem()">Add Menu Item</button>
+
+        <hr>
+
+        <h2>Manage Restaurant Menu</h2>
+
+        <div id="menu-list"></div>
+
+        <hr>
+
+        <!-- INCOMING CUSTOMER ORDERS -->
+        <h2>Incoming Customer Orders</h2>
+
+        <div id="incoming-orders"></div>
+
+    </section>
+
+    <footer>
+        <p>Azteca Roadhouse | Manager Portal</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
