@@ -1,31 +1,31 @@
 const menu = [
 
-{category:"Tacos", name:"Beef Taco", price:3.50, image:"images/taco.jpg"},
-{category:"Tacos", name:"Chicken Taco", price:3.00, image:"images/taco.jpg"},
+{category:"Tacos", name:"Beef Taco", price:3.50, image:"images/beeftaco.webp"},
+{category:"Tacos", name:"Chicken Taco", price:3.00, image:"images/chickentaco.jpg"},
 {category:"Tacos", name:"Steak Taco", price:4.00, image:"images/taco.jpg"},
 
 {category:"Quesadillas", name:"Cheese Quesadilla", price:8.00, image:"images/quesadilla.jpg"},
-{category:"Quesadillas", name:"Chicken Quesadilla", price:10.00, image:"images/quesadilla.jpg"},
-{category:"Quesadillas", name:"Steak Quesadilla", price:12.00, image:"images/quesadilla.jpg"},
+{category:"Quesadillas", name:"Chicken Quesadilla", price:10.00, image:"images/chickenquesadilla.webp"},
+{category:"Quesadillas", name:"Steak Quesadilla", price:12.00, image:"images/steakquesadilla.webp"},
 
 {category:"Burritos", name:"Beef Burrito", price:10.50, image:"images/burrito.webp"},
-{category:"Burritos", name:"Chicken Burrito", price:11.00, image:"images/burrito.webp"},
-{category:"Burritos", name:"Steak Burrito", price:12.50, image:"images/burrito.webp"},
+{category:"Burritos", name:"Chicken Burrito", price:11.00, image:"images/chickenburrito.jpg"},
+{category:"Burritos", name:"Steak Burrito", price:12.50, image:"images/steakburrito.jpg"},
 
-{category:"Appetizers", name:"Beef Nachos", price:10.00, image:"images/appetizer.jpg"},
-{category:"Appetizers", name:"Loaded Chicken Nachos", price:12.00, image:"images/appetizer.jpg"},
-{category:"Appetizers", name:"Guacamole & Chips", price:7.00, image:"images/appetizer.jpg"},
-{category:"Appetizers", name:"Mexican Street Corn", price:5.50, image:"images/appetizer.jpg"},
+{category:"Appetizers", name:"Beef Nachos", price:10.00, image:"images/beefnachos.webp"},
+{category:"Appetizers", name:"Loaded Chicken Nachos", price:12.00, image:"images/loadedchickenachos.webp"},
+{category:"Appetizers", name:"Guacamole & Chips", price:7.00, image:"images/guacamole&chips.webp"},
+{category:"Appetizers", name:"Mexican Street Corn", price:5.50, image:"images/mexicanstreetcorn.webp"},
 
 {category:"Rice Bowls", name:"Mexican Rice Bowl", price:9.50, image:"images/rice-bowl.png"},
 
 {category:"Fajitas", name:"Chicken Fajitas", price:14.00, image:"images/fajitas.webp"},
 {category:"Fajitas", name:"Steak Fajitas", price:16.00, image:"images/fajitas.webp"},
 
-{category:"Combo Meals", name:"Combo Plate (Taco, Burrito & Rice)", price:15.00, image:"images/burrito.webp"},
+{category:"Combo Meals", name:"Combo Plate (Taco, Burrito & Rice)", price:15.00, image:"images/combo.jpg"},
 
 {category:"Enchiladas", name:"Beef Enchiladas (3)", price:13.00, image:"images/enchiladas.jpg"},
-{category:"Enchiladas", name:"Chicken Enchiladas (3)", price:13.50, image:"images/enchiladas.jpg"},
+{category:"Enchiladas", name:"Chicken Enchiladas (3)", price:13.50, image:"images/chickenenchiladas.jpg"},
 
 {category:"Desserts", name:"Churros (2)", price:5.00, image:"images/churros.jpg"}
 
