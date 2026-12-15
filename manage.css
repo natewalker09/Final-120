@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4eee5;
+    color: #33231c;
+}
+
+header {
+    background-color: #291b16;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: #e99a35;
+    font-size: 32px;
+    margin: 0 0 8px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: #e99a35;
+}
+
+section {
+    text-align: center;
+    padding: 25px;
+}
+
+.login-section {
+    background-color: white;
+    width: min(90%, 380px);
+    margin: 55px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+h2 {
+    color: #8b3c20;
+    margin: 15px 0;
+}
+
+.form-box {
+    max-width: 420px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-box label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+input, select {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    margin: 6px 0 12px;
+    border: 1px solid #b9a99d;
+    border-radius: 5px;
+    font: inherit;
+    background: white;
+}
+
+.login-section input {
+    max-width: 300px;
+    margin: 15px auto;
+}
+
+.checkbox-label {
+    display: flex !important;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.checkbox-label input {
+    width: auto;
+    margin: 0;
+}
+
+button {
+    background-color: #a94720;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    margin: 6px 4px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #703016;
+}
+
+.delete-btn {
+    background-color: #b71c1c;
+}
+
+.delete-btn:hover {
+    background-color: #7f0000;
+}
+
+#dashboard {
+    background-color: white;
+    max-width: 900px;
+    margin: 35px auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.menu-item {
+    background-color: #f4eee5;
+    padding: 18px;
+    margin: 15px auto;
+    max-width: 550px;
+    border-radius: 8px;
+    text-align: left;
+    border: 1px solid #dfd3c8;
+}
+
+.category-tag {
+    display: inline-block;
+    background: #8b3c20;
+    color: white;
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    margin-bottom: 6px;
+}
+
+#login-message {
+    color: #8b3c20;
+}
+
+footer {
+    background-color: #291b16;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 35px;
+}

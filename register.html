@@ -1,39 +1,39 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Register</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azteca Roadhouse - Register</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <div class="left-img">
-        <img src="download.webp" class="first-image">
+        <img src="download.webp" alt="Azteca Roadhouse food" class="first-image">
     </div>
 
     <div class="right-content">
-        <a href="index.html">Login</a>
-        <a href="register.html">Register</a>
-
-        <h3>Sign Up</h3>
-
-        <div class="info-box">
-            <label>Username</label>
-            <input type="text" id="user-signup">
-
-            <label>Password</label>
-            <input type="password" id="pass-signup">
-
-            <label>Confirm Password</label>
-            <input type="password" id="pass-confirm">
-
-            <button id="signup-btn">Register</button>
-
-            <p id="message"></p>
+        <h1 class="auth-title">Azteca Roadhouse</h1>
+        <div class="auth-links">
+            <a class="btn" href="index.html">Login</a>
+            <a class="btn active" href="register.html">Register</a>
         </div>
-    </div>
 
-    <script src="home.js"></script>
+        <h2>Sign Up</h2>
+        <div class="info-box">
+            <label for="user-signup">Username</label>
+            <input type="text" id="user-signup" placeholder="Choose a username">
+
+            <label for="pass-signup">Password</label>
+            <input type="password" id="pass-signup" placeholder="Choose a password">
+
+            <label for="pass-confirm">Confirm Password</label>
+            <input type="password" id="pass-confirm" placeholder="Enter password again">
+
+            <button type="button" id="signup-btn">Register</button>
+        </div>
+        <p id="message"></p>
+        <p class="small-text">Already have an account? <a href="index.html">Login here</a></p>
+    </div>
+    <script src="index.js"></script>
 </body>
 </html>

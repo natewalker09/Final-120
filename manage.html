@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azteca Roadhouse - Manager Portal</title>
+    <link rel="stylesheet" href="manage.css">
+</head>
+<body>
+    <header>
+        <h1>AZTECA ROADHOUSE</h1>
+        <p>Manager Portal</p>
+        <nav><a href="home.html">Restaurant</a><a href="index.html">Log Out</a></nav>
+    </header>
+
+    <section class="login-section" id="login-section">
+        <h2>Manager Login</h2>
+        <p>Enter your manager information.</p>
+        <input type="text" id="username" placeholder="Enter Username">
+        <input type="password" id="password" placeholder="Enter Password">
+        <button onclick="managerLogin()">Login</button>
+        <p id="login-message"></p>
+    </section>
+
+    <section id="dashboard" style="display: none;">
+        <h2>Manager Dashboard</h2>
+        <p>Welcome to Azteca Roadhouse Menu Management.</p>
+        <button onclick="managerLogout()">Logout</button>
+        <hr>
+
+        <h2>Edit Featured Meal Deal</h2>
+        <div class="form-box">
+            <label for="deal-edit-title">Meal Deal Title</label>
+            <input type="text" id="deal-edit-title" placeholder="Meal Deal Title">
+
+            <label for="deal-edit-description">Meal Deal Included Items / Description</label>
+            <input type="text" id="deal-edit-description" placeholder="What's included in the deal">
+
+            <label for="deal-edit-price">Meal Deal Price ($)</label>
+            <input type="number" id="deal-edit-price" step="0.01" placeholder="Price">
+
+            <label class="checkbox-label">
+                <input type="checkbox" id="deal-edit-active" checked> Show Meal Deal on Restaurant Page
+            </label>
+
+            <button onclick="saveMealDeal()">Save Meal Deal</button>
+        </div>
+        <hr>
+
+        <h2>Add Menu Item</h2>
+        <div class="form-box">
+            <label for="item-category">Category</label>
+            <select id="item-category">
+                <option value="Tacos">Tacos</option>
+                <option value="Quesadillas">Quesadillas</option>
+                <option value="Burritos">Burritos</option>
+                <option value="Appetizers">Appetizers</option>
+                <option value="Rice Bowls">Rice Bowls</option>
+                <option value="Fajitas">Fajitas</option>
+                <option value="Combo Meals">Combo Meals</option>
+                <option value="Enchiladas">Enchiladas</option>
+                <option value="Desserts">Desserts</option>
+            </select>
+
+            <label for="item-name">Food Name</label>
+            <input type="text" id="item-name" placeholder="Food Name">
+
+            <label for="item-description">Food Description</label>
+            <input type="text" id="item-description" placeholder="Food Description">
+
+            <label for="item-price">Food Price ($)</label>
+            <input type="number" id="item-price" step="0.01" placeholder="Food Price">
+
+            <label for="item-image">Image Path or URL (optional)</label>
+            <input type="text" id="item-image" placeholder="e.g., images/taco.jpg">
+
+            <button onclick="addItem()">Add Menu Item</button>
+        </div>
+        <hr>
+
+        <h2>Manage Restaurant Menu</h2>
+        <div id="menu-list"></div>
+        <hr>
+
+        <h2>Incoming Customer Orders</h2>
+        <div id="incoming-orders"></div>
+    </section>
+
+    <footer><p>Azteca Roadhouse | Manager Portal</p></footer>
+    <script src="index.js"></script>
+</body>
+</html>
